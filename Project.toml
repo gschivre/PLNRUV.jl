@@ -1,7 +1,7 @@
 name = "PLNRUV"
 uuid = "c3955def-8f88-4daa-8004-c62d99b73a75"
 version = "0.1.0"
-authors = ["Geoffrey Schivre <geoffrey.schivre@gmail.com>"]
+authors = ["Geoffrey Schivre"]
 
 [deps]
 Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
